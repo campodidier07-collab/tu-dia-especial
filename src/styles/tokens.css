@@ -1,0 +1,54 @@
+:root {
+  /* Pitch-Black Obsidian, Neon Violet & Electric-Blue Aurora Palette */
+  --bg-void: #020309;
+  --bg-night: #040614;
+  --bg-deep: #080b1f;
+
+  --neon-violet: #a855f7;
+  --neon-lilac: #c084fc;
+  --neon-lilac-bright: #e9d5ff;
+  --neon-indigo: #6366f1;
+  --neon-blue: #3b82f6;
+  --neon-cyan: #38bdf8;
+
+  --accent-lilac: #c084fc;
+  --accent-lilac-soft: #dfd0ff;
+  --accent-blue: #38bdf8;
+  --accent-indigo: #818cf8;
+
+  --neon-border-gradient: linear-gradient(135deg, #c084fc 0%, #8b5cf6 35%, #3b82f6 72%, #38bdf8 100%);
+  --neon-border-gradient-alt: linear-gradient(90deg, #a855f7 0%, #6366f1 50%, #38bdf8 100%);
+  --accent-gradient: linear-gradient(110deg, #c084fc 0%, #8b5cf6 46%, #38bdf8 100%);
+  --accent-gradient-soft: linear-gradient(110deg, rgba(192, 132, 252, 0.95) 0%, rgba(139, 92, 246, 0.95) 48%, rgba(56, 189, 248, 0.95) 100%);
+
+  --text-primary: #f8f6ff;
+  --text-secondary: rgba(226, 228, 252, 0.82);
+  --text-muted: rgba(168, 178, 224, 0.62);
+
+  --polaroid-paper: #fcfbff;
+  --polaroid-ink: #242038;
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Neon Glow Shadows */
+  --shadow-neon-card:
+    0 0 26px rgba(168, 85, 247, 0.32),
+    0 0 56px rgba(56, 189, 248, 0.2),
+    inset 0 0 24px rgba(139, 92, 246, 0.12);
+  --shadow-neon-btn:
+    0 0 20px rgba(168, 85, 247, 0.42),
+    0 0 42px rgba(56, 189, 248, 0.26);
+  --shadow-glow-lilac:
+    0 0 28px rgba(192, 132, 252, 0.45),
+    0 0 60px rgba(56, 189, 248, 0.28);
+  --shadow-polaroid-neon:
+    0 14px 36px rgba(2, 3, 12, 0.85),
+    0 0 24px rgba(168, 85, 247, 0.45),
+    0 0 42px rgba(59, 130, 246, 0.28);
+
+  /* Motion */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+}
